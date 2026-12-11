@@ -84,8 +84,8 @@ I enjoy working with data, developing automated reporting systems, managing data
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MihiranEdirisinghe&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MihiranEdirisinghe&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages"/>
+  <img src="./profile/stats.svg" height="165" alt="GitHub Stats"/>
+  <img src="./profile/top-langs.svg" height="165" alt="Top Languages"/>
 </p>
 
 <p align="center">
